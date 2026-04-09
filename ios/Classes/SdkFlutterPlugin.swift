@@ -184,6 +184,7 @@ public class SdkFlutterPlugin: NSObject, FlutterPlugin {
         case .networkError: return "networkError"
         case .cameraAccessDenied: return "cameraAccessDenied"
         case .unknown: return "unknown"
+        @unknown default: return "unknown"
         }
     }
 }
